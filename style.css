@@ -438,3 +438,18 @@ footer {
         padding: 1rem 0;
     }
 }
+
+
+.learn-more {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: #2F4838;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.learn-more:hover {
+    color: #637545;
+    text-decoration: underline;
+}
